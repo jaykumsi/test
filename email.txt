@@ -1,0 +1,18 @@
+Please find attached the daily status report for the MBM Sybase Modernization initiative, covering MigrateX migration and MSK code remediation, with a comparison against yesterday’s progress.
+
+Key highlights:
+
+MigrateX: 9 additional databases and 51 additional tables completed data migration, with failed tables reduced from 148 to 99.
+
+MSK Remediation: 100% of the in-scope code objects have been converted, with deployment progressing from 92.81% to 94.49%. An additional 14 objects were deployed, leaving 46 outstanding.
+
+Year-end target: I will continue coordinating with the respective technical teams to address outstanding items and assess readiness against the December 31 database object migration target.
+
+CDC: The MigrateX POC is in progress, with an expected validation timeline of 2–4 weeks. Final tool selection will be based on the POC outcome.
+
+I will continue tracking daily progress, risks and dependencies and share regular updates.
+
+Please let me know if you would like any additional metrics included in the report.
+
+Thanks,
+Jay
